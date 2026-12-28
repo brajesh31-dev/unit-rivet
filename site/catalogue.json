@@ -1,0 +1,31 @@
+{
+  "units": [
+    {"id":"one","name":"Dimensionless","symbol":"1","dim":[0,0],"n":"1","d":"1"},
+    {"id":"mm","name":"Millimetre","symbol":"mm","dim":[1,0],"n":"1","d":"1000"},
+    {"id":"cm","name":"Centimetre","symbol":"cm","dim":[1,0],"n":"1","d":"100"},
+    {"id":"m","name":"Metre","symbol":"m","dim":[1,0],"n":"1","d":"1"},
+    {"id":"km","name":"Kilometre","symbol":"km","dim":[1,0],"n":"1000","d":"1"},
+    {"id":"in","name":"International inch","symbol":"in","dim":[1,0],"n":"254","d":"10000"},
+    {"id":"ft","name":"International foot","symbol":"ft","dim":[1,0],"n":"3048","d":"10000"},
+    {"id":"yd","name":"International yard","symbol":"yd","dim":[1,0],"n":"9144","d":"10000"},
+    {"id":"s","name":"Second","symbol":"s","dim":[0,1],"n":"1","d":"1"},
+    {"id":"min","name":"Minute","symbol":"min","dim":[0,1],"n":"60","d":"1"},
+    {"id":"h","name":"Hour","symbol":"h","dim":[0,1],"n":"3600","d":"1"},
+    {"id":"cm2","name":"Square centimetre","symbol":"cm²","dim":[2,0],"n":"1","d":"10000"},
+    {"id":"m2","name":"Square metre","symbol":"m²","dim":[2,0],"n":"1","d":"1"},
+    {"id":"ft2","name":"Square international foot","symbol":"ft²","dim":[2,0],"n":"9290304","d":"100000000"},
+    {"id":"cm3","name":"Cubic centimetre","symbol":"cm³","dim":[3,0],"n":"1","d":"1000000"},
+    {"id":"m3","name":"Cubic metre","symbol":"m³","dim":[3,0],"n":"1","d":"1"},
+    {"id":"l","name":"Litre","symbol":"L","dim":[3,0],"n":"1","d":"1000"},
+    {"id":"ms","name":"Metres per second","symbol":"m/s","dim":[1,-1],"n":"1","d":"1"},
+    {"id":"kmh","name":"Kilometres per hour","symbol":"km/h","dim":[1,-1],"n":"1000","d":"3600"}
+  ],
+  "presets": [
+    {"id":"inch","title":"Length conversion","operation":"convert","a":"2.54","au":"cm","b":"1","bu":"m","target":"in"},
+    {"id":"sum","title":"Two lengths","operation":"add","a":"12","au":"in","b":"1","bu":"ft","target":"m"},
+    {"id":"area","title":"Square units","operation":"multiply","a":"2","au":"ft","b":"3","bu":"ft","target":"m2"},
+    {"id":"rate","title":"Length over time","operation":"divide","a":"1","au":"km","b":"2","bu":"min","target":"kmh"},
+    {"id":"volume","title":"Volume conversion","operation":"convert","a":"1","au":"l","b":"1","bu":"m","target":"cm3"},
+    {"id":"mismatch","title":"Incompatible addition","operation":"add","a":"3","au":"m","b":"2","bu":"s","target":"base"}
+  ]
+}
