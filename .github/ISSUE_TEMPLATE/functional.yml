@@ -1,0 +1,16 @@
+name: Functional issue
+description: Reproduce a local fictional unit arithmetic problem.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Invented operands, units, operation and target
+      description: No real measurements or private information.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed exact fraction or dim
+    validations:
+      required: true
