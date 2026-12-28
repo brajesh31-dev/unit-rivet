@@ -1,0 +1,10 @@
+name: Model or source-factor correction
+description: Suggest a verified exact-factor or arithmetic correction.
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Concern, primary definition and expected result
+      description: Include appropriate official source evidence.
+    validations:
+      required: true
