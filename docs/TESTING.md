@@ -7,3 +7,18 @@ Browser QA requires an approved existing Chrome-family executable and test-only 
 Pinned Pages runs model and actual browser checks before uploading only site; a downstream deployment job receives necessary permissions. Separate pinned CodeQL scans JS/TS and Actions. No license grant, package registry, release workflow, backend or credential is configured. The Pages artifact excludes tests, administrative files, dependencies and private data.
 
 Troubleshooting: if catalogue loading fails, verify the local HTTP server exposes site/catalogue.json and Retry. Direct file URLs are unsupported. Pending input changes do not update the old receipt until Calculate. If adding unlike units fails, check both dimension exponents; the app cannot infer semantic compatibility. If a named output unit is missing, the local catalogue has no matching dimension vector, and a coherent output is still offered. If the result is a repeating decimal, use the exact fraction rather than the rounded text. Input precision and rounding do not constitute measurement-uncertainty handling. Refresh clears the current calculation. Never submit actual sensitive records, or rely on this exercise for real engineering, medical or other safety-critical decisions.
+
+## Recorded deployed baseline
+
+The exact [source baseline 590ee6ac](https://github.com/brajesh31-dev/unit-rivet/commit/590ee6ac4add1b4a5e2659d5601e981a21ff36c5) passed [Pages run 52312245194](https://github.com/brajesh31-dev/unit-rivet/actions/runs/52312245194) and [CodeQL run 52312245236](https://github.com/brajesh31-dev/unit-rivet/actions/runs/52312245236). Direct deployed byte checks matched all ten public static paths; an unknown path returned HTTP 404. Separately, live user-interface checks recorded the following results.
+
+| Interaction | Observed state |
+|---|---|
+| Default conversion | 2.54 cm → 1.0000 in |
+| Square-units preset | 2 ft × 3 ft → 0.5574 m² |
+| Set eight decimal places | 0.55741824 m²; exact fraction 435483/781250 |
+| Add incompatible dimensions | Rejected |
+| Length-over-time preset | 1 km / 2 min → 30.00000000 km/h |
+| Set B to zero, then Calculate | “Division by zero is undefined”; previous receipt hidden |
+
+The recorded live checks supplement the hosted suite. They do not imply exhaustive browser coverage beyond the configured test matrix, nor independent certification of safety, measurement uncertainty or all security properties. This documentation-only update does not alter runtime, workflows, model tests or site files.
