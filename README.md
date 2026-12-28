@@ -59,6 +59,12 @@ bounded decimal input + exact unit scale
 
 The pure model uses BigInt rational arithmetic with normalized denominator signs and integer GCD. The browser adapter only renders and coordinates native inputs. [Model reference](docs/MODEL.md) describes the exact formulas, dimension vectors and independent test oracle.
 
+## Hosted source-preview verification
+
+The deployed source baseline [590ee6ac](https://github.com/brajesh31-dev/unit-rivet/commit/590ee6ac4add1b4a5e2659d5601e981a21ff36c5) passed [Pages verification](https://github.com/brajesh31-dev/unit-rivet/actions/runs/52312245194) and [CodeQL](https://github.com/brajesh31-dev/unit-rivet/actions/runs/52312245236). All ten published static paths were checked against their exact deployed bytes, and an unknown path returned HTTP 404.
+
+The [live bench](https://brajesh31-dev.github.io/unit-rivet/) was exercised directly: the default 2.54 cm conversion displayed 1.0000 in; the square-units example displayed 0.5574 m² and, at eight places, 0.55741824 with exact fraction 435483/781250. Unlike-dimension addition was rejected. The length-over-time example displayed 30.00000000 km/h; changing B to zero and calculating gave “Division by zero is undefined” and removed the stale receipt. These checks demonstrate the advertised arithmetic and rejection paths, not a comprehensive security or scientific certification.
+
 ## Documentation
 
 - [Exact arithmetic model](docs/MODEL.md)
