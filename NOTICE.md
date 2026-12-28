@@ -1,0 +1,3 @@
+# Notice
+
+Unit Rivet includes original application code, SVG precision-bench illustration, fictional numeric examples and documentation. It cites the public PSDI MADICES 2 Workshop 2024 topic and official NIST unit-definition references. Numeric conversion definitions are conventional facts; compound factors are independently calculated. No source document, participant work, external dataset, ontology, official artwork or branding is copied or bundled. No affiliation, participation, award, official calibration or challenge compliance is asserted. This source preview conveys no separate reuse license or registry/release approval.
