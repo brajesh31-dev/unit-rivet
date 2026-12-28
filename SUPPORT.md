@@ -1,0 +1,3 @@
+# Support
+
+Report a reproducible issue using short invented operand values, unit IDs, operation, target and displayed precision, and expected/actual exact fraction or dimensions. For layout problems include browser version, viewport and motion preference. Never supply actual private measurements, sensitive documents, personal information or credentials. Consult [model](docs/MODEL.md) for exact arithmetic and [testing](docs/TESTING.md) for pending state, error and retry details. Use [security guidance](SECURITY.md) for security issues. This preview is not a professional measurement or engineering service.
